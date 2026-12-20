@@ -1,3 +1,8 @@
+## 0.4.1
+
+Show an empty permission set as "unrestricted" instead of "none". A user or app with no permissions set carries no
+permissions claim, which passes every permission check.
+
 ## 0.4.0
 
 Move the session onto the shared auth libraries. Authorization still comes from

@@ -39,9 +39,9 @@ describe('formatPermissions', () => {
 })
 
 describe('describePermissions', () => {
-  it('reads none when nothing is granted', () => {
-    expect(describePermissions('')).toBe('none')
-    expect(describePermissions(null)).toBe('none')
+  it('reads unrestricted when no permissions are set', () => {
+    expect(describePermissions('')).toBe('unrestricted')
+    expect(describePermissions(null)).toBe('unrestricted')
   })
 
   it('reads the canonical letters otherwise', () => {
