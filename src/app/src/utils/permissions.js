@@ -22,7 +22,7 @@ function formatPermissions(letters) {
 function describePermissions(permissions) {
   const parsed = parsePermissions(permissions)
   if (!parsed.length) {
-    return 'none'
+    return 'unrestricted'
   }
   return parsed.join('')
 }
